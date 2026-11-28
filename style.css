@@ -1,0 +1,19 @@
+body{
+    background-color: #0A0A0A; 
+}
+
+h1{
+    font-family: 'Chakra Petch', sans-serif;
+    color: #F8FAFC;
+}
+.Opcoes-de-clicar{
+    font-family: 'Chakra Petch', Arial, sans-serif;
+    color: #F8FAFC;
+    position: fixed;
+    display: flex;
+    gap: 20px;
+    top: 32px;    /* Distância do topo (use 0 para colar na borda) */
+    right: 20px;  /* Distância da direita (use 0 para colar na borda) */
+    z-index: 1000; /* Garante que fique por cima de outros elementos */
+    font-size: 20px;
+}
