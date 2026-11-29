@@ -38,14 +38,20 @@ h2{
     font-size: 20px;
     
 }
+.Apresentacao-mais-pessoal{
+    margin-top: -30px;
+}
+.Parte-do-apresentacao-mais-pessoal{
+    margin-top: -20px;
+}
 .Barra1{
     border: none;              /* Remove a borda padrão do navegador */
     height: 10px;               /* Espessura da linha */                                    /*Adicionar mais dessas dps debaixo de cada link */
     background-color: #89F336; /* Cor da linha */
     width: 36%;                /* Largura (100% ocupa a tela toda) */
     margin: 5px;         /* Espaçamento em cima/baixo e centraliza */
-    margin-top: -860px;
     position: fixed;
+    top: 60px;
   }
 .Barra2{
     border: none;              /* Remove a borda padrão do navegador */
@@ -53,7 +59,7 @@ h2{
     background-color: #89F336; /* Cor da linha */
     width: 0.5%;                /* Largura (100% ocupa a tela toda) */
     margin: 5px;         /* Espaçamento em cima/baixo e centraliza */
-    margin-top: -755px;
+    margin-top: -1035px;
     margin-left: 18px;
 }
 .Opcoes-de-clicar,
