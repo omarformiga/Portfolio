@@ -36,7 +36,7 @@ hr {
     background-color: #89F336; /* Cor da linha */
     width: 36%;                /* Largura (100% ocupa a tela toda) */
     margin: 5px;         /* Espaçamento em cima/baixo e centraliza */
-    margin-top: -120px;
+    margin-top: -460px;
   }
 .Barra2{
     border: none;              /* Remove a borda padrão do navegador */
@@ -44,7 +44,7 @@ hr {
     background-color: #89F336; /* Cor da linha */
     width: 0.35%;                /* Largura (100% ocupa a tela toda) */
     margin: 5px;         /* Espaçamento em cima/baixo e centraliza */
-    margin-top: 35px;
+    margin-top: 43px;
     margin-left: 18px;
 }
 img{
@@ -55,14 +55,11 @@ img{
     object-fit: cover;
     border: 5px solid #89F336;
     margin-left: 1200px;
-    margin-top: 125px;
+    margin-top: 0px;
 }
 p{
     
-  display: -webkit-box;
-  -webkit-line-clamp: 3; /* máximo de 3 linhas */
-  -webkit-box-orient: vertical;
-  overflow: hidden;
-  text-overflow: ellipsis;
+  max-width: 35ch;
+  font-size: clamp(1rem, 2vw, 1.5rem);
 
 }
