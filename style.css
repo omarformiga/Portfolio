@@ -2,16 +2,23 @@
  
 body{
     background-color: #0A0A0A; 
+    margin: 0;
+    padding: 0;
 }
 
 h1{
     font-family: 'Chakra Petch', sans-serif;
     color: #F8FAFC;
-    columns: 100px 100px;
+    columns: 100px 100px; 
     margin-left: 15px;
+    position: fixed;
+    margin-top: -43.5px;
+    z-index: 10;
 }
 h2{
     margin-left: -20px;
+    font-size: 80px;
+    padding-top: 60px;
 }
 .Quem-sou-eu{
     font-family: 'Chakra Petch', sans-serif;
@@ -29,23 +36,38 @@ h2{
     right: 20px;  /* Distância da direita (use 0 para colar na borda) */
     z-index: 1000; /* Garante que fique por cima de outros elementos */
     font-size: 20px;
+    
 }
-hr {
+.Barra1{
     border: none;              /* Remove a borda padrão do navegador */
     height: 10px;               /* Espessura da linha */                                    /*Adicionar mais dessas dps debaixo de cada link */
     background-color: #89F336; /* Cor da linha */
     width: 36%;                /* Largura (100% ocupa a tela toda) */
     margin: 5px;         /* Espaçamento em cima/baixo e centraliza */
-    margin-top: -460px;
+    margin-top: -860px;
+    position: fixed;
   }
 .Barra2{
     border: none;              /* Remove a borda padrão do navegador */
-    height: 7px;               /* Espessura da linha */                                    /*Adicionar mais dessas dps debaixo de cada link */
+    height: 10px;               /* Espessura da linha */                                    /*Adicionar mais dessas dps debaixo de cada link */
     background-color: #89F336; /* Cor da linha */
-    width: 0.35%;                /* Largura (100% ocupa a tela toda) */
+    width: 0.5%;                /* Largura (100% ocupa a tela toda) */
     margin: 5px;         /* Espaçamento em cima/baixo e centraliza */
-    margin-top: 43px;
+    margin-top: -755px;
     margin-left: 18px;
+}
+.Opcoes-de-clicar,
+h1, .Barra1 {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+/* Esconde os dois quando a página rola */
+.Opcoes-de-clicar.escondido,
+h1.escondido, .Barra1.escondido {
+  opacity: 0;
+  transform: translateY(-20px);
+  pointer-events: none;
 }
 img{
     width: 550px;         /* Largura fixa */
@@ -55,11 +77,14 @@ img{
     object-fit: cover;
     border: 5px solid #89F336;
     margin-left: 1200px;
-    margin-top: 0px;
+    margin-top: 40px;
 }
 p{
     
   max-width: 35ch;
   font-size: clamp(1rem, 2vw, 1.5rem);
 
+}
+.introducao1{
+    font-size: 30px;
 }
