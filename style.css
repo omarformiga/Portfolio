@@ -1,3 +1,5 @@
+@import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&display=swap');
+ 
 body{
     background-color: #0A0A0A; 
 }
@@ -5,6 +7,17 @@ body{
 h1{
     font-family: 'Chakra Petch', sans-serif;
     color: #F8FAFC;
+    columns: 100px 100px;
+    margin-left: 15px;
+}
+h2{
+    margin-left: -20px;
+}
+.Quem-sou-eu{
+    font-family: 'Chakra Petch', sans-serif;
+    color: #F8FAFC;
+    margin-left: 50px;
+    margin-top: 50px;
 }
 .Opcoes-de-clicar{
     font-family: 'Chakra Petch', Arial, sans-serif;
@@ -16,4 +29,40 @@ h1{
     right: 20px;  /* Distância da direita (use 0 para colar na borda) */
     z-index: 1000; /* Garante que fique por cima de outros elementos */
     font-size: 20px;
+}
+hr {
+    border: none;              /* Remove a borda padrão do navegador */
+    height: 10px;               /* Espessura da linha */                                    /*Adicionar mais dessas dps debaixo de cada link */
+    background-color: #89F336; /* Cor da linha */
+    width: 36%;                /* Largura (100% ocupa a tela toda) */
+    margin: 5px;         /* Espaçamento em cima/baixo e centraliza */
+    margin-top: -120px;
+  }
+.Barra2{
+    border: none;              /* Remove a borda padrão do navegador */
+    height: 7px;               /* Espessura da linha */                                    /*Adicionar mais dessas dps debaixo de cada link */
+    background-color: #89F336; /* Cor da linha */
+    width: 0.35%;                /* Largura (100% ocupa a tela toda) */
+    margin: 5px;         /* Espaçamento em cima/baixo e centraliza */
+    margin-top: 35px;
+    margin-left: 18px;
+}
+img{
+    width: 550px;         /* Largura fixa */
+    height: 550px;
+    border-radius: 50%;
+    right: 20px;
+    object-fit: cover;
+    border: 5px solid #89F336;
+    margin-left: 1200px;
+    margin-top: 125px;
+}
+p{
+    
+  display: -webkit-box;
+  -webkit-line-clamp: 3; /* máximo de 3 linhas */
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
 }
