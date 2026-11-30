@@ -1,12 +1,11 @@
-// OBS esse efeito do scroll parte dele peguei pronto na internet e modifiquei
-const elementosParaEsconder = document.querySelectorAll('.Opcoes-de-clicar, h1, .Barra1');
+const topo = document.querySelector('.topo');
+let ultimoScroll = 0;
 
 window.addEventListener('scroll', () => {
-  elementosParaEsconder.forEach((elemento) => {
-    if (window.scrollY > 100) {
-      elemento.classList.add('escondido');
-    } else {
-      elemento.classList.remove('escondido');
-    }
-  });
+  const atual = window.scrollY;
+  const descendo = atual > ultimoScroll;
+
+  topo.classList.toggle('escondido', descendo && atual > 100);
+
+  ultimoScroll = atual;
 });

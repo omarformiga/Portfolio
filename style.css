@@ -1,147 +1,173 @@
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&display=swap');
- 
-body{
-    background-color: #0A0A0A; 
+
+/* =========================================
+   BASE (vale para a página inteira)
+   ========================================= */
+
+* {
+    box-sizing: border-box;   /* padding e borda contam dentro da largura */
+}
+
+body {
+    margin: 0;
+    background-color: #0A0A0A;
+    color: #F8FAFC;
+    font-family: 'Chakra Petch', sans-serif;
+}
+
+a {
+    color: #89F336;
+    margin-left: 40px;
+}
+
+/* Caixa que limita a largura e centraliza (usada no header, main e footer) */
+.conteudo {
+    max-width: 1200px;        /* nunca passa disso */
+    margin-inline: auto;      /* centraliza quando a tela é maior */
+    padding: 0 20px;
+}
+
+
+/* =========================================
+   CABEÇALHO
+   ========================================= */
+
+.topo {
+    position: sticky;         /* gruda no topo quando você rola */
+    top: 0;
+    z-index: 10;              /* fica por cima do resto */
+    background-color: #0A0A0A;
+    transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+/* Classe que o main.js adiciona para esconder o cabeçalho ao rolar */
+.topo.escondido {
+    opacity: 0;
+    transform: translateY(-20px);
+    pointer-events: none;
+}
+
+.topo-interno {
+    display: flex;
+    justify-content: space-between;   /* título na esquerda, menu na direita */
+    align-items: center;
+    flex-wrap: wrap;                  /* o menu desce se faltar espaço */
+    gap: 20px;
+    padding-block: 20px;
+}
+
+.titulo-site {
+    margin: 0;
+    font-size: 1.6rem;
+    font-weight: 700;
+    border-bottom: 10px solid #89F336;   /* a barra verde embaixo do título */
+}
+
+.menu {
+    list-style: none;
     margin: 0;
     padding: 0;
-}
-
-h1{
-    font-family: 'Chakra Petch', sans-serif;
-    color: #F8FAFC;
-    columns: 100px 100px; 
-    margin-left: 15px;
-    position: fixed;
-    margin-top: -43.5px;
-    z-index: 10;
-}
-h2{
-    margin-left: -20px;
-    font-size: 5rem;
-    padding-top: 60px;
-}
-.Quem-sou-eu{
-    font-family: 'Chakra Petch', sans-serif;
-    color: #F8FAFC;
-    margin-left: 50px;
-    margin-top: 50px;
-}
-.Opcoes-de-clicar{
-    font-family: 'Chakra Petch', Arial, sans-serif;
-    color: #F8FAFC;
-    position: fixed;
     display: flex;
     gap: 20px;
-    top: 32px;    /* Distância do topo (use 0 para colar na borda) */
-    right: 20px;  /* Distância da direita (use 0 para colar na borda) */
-    z-index: 1000; /* Garante que fique por cima de outros elementos */
     font-size: 1.25rem;
-    
 }
-.Apresentacao-mais-pessoal{
-    margin-top: -30px;
+
+.menu a {
+    color: inherit;
+    text-decoration: none;
 }
-.Parte-do-apresentacao-mais-pessoal{
-    margin-top: -20px;
+
+.menu a:hover,
+.menu a[aria-current="page"] {
+    color: #89F336;
 }
-.Barra1{
-    border: none;              /* Remove a borda padrão do navegador */
-    height: 10px;               /* Espessura da linha */                                    /*Adicionar mais dessas dps debaixo de cada link */
-    background-color: #89F336; /* Cor da linha */
-    width: 36%;                /* Largura (100% ocupa a tela toda) */
-    margin: 5px;         /* Espaçamento em cima/baixo e centraliza */
-    position: fixed;
-    top: 60px;
-  }
-.Barra2{
-    border: none;              /* Remove a borda padrão do navegador */
-    height: 10px;               /* Espessura da linha */                                    /*Adicionar mais dessas dps debaixo de cada link */
-    background-color: #89F336; /* Cor da linha */
-    width: 0.5%;                /* Largura (100% ocupa a tela toda) */
-    margin: 5px;         /* Espaçamento em cima/baixo e centraliza */
-    margin-top: -1035px;
-    margin-left: 18px;
+
+
+/* =========================================
+   CONTEÚDO: texto de um lado, foto do outro
+   ========================================= */
+
+.sobre {
+    display: grid;
+    grid-template-columns: 1fr 400px;   /* texto flexível + coluna fixa da foto */
+    gap: 40px;
+    align-items: start;
+    padding-block: 40px;
 }
-.Opcoes-de-clicar,
-h1, .Barra1 {
-  opacity: 1;
-  transform: translateY(0);
-  transition: opacity 0.4s ease, transform 0.4s ease;
+
+h1 {
+    font-size: clamp(2.5rem, 7vw, 5rem);
+    margin: 0 0 20px;
 }
-/* Esconde os dois quando a página rola */
-.Opcoes-de-clicar.escondido,
-h1.escondido, .Barra1.escondido {
-  opacity: 0;
-  transform: translateY(-20px);
-  pointer-events: none;
+
+.texto p {
+    max-width: 45ch;
+    font-size: clamp(1rem, 2vw, 1.5rem);
 }
-#MinhaFoto{
-    width: 550px;         /* Largura fixa */
-    height: 550px;
-    border-radius: 50%;
-    right: 20px;
+
+.texto .introducao {
+    font-size: 2rem;
+}
+
+
+/* =========================================
+   COLUNA LATERAL: foto e ícones
+   ========================================= */
+
+.lateral {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+#MinhaFoto {
+    width: 100%;
+    aspect-ratio: 1;          /* altura igual à largura = quadrado */
+    border-radius: 50%;       /* quadrado vira círculo */
     object-fit: cover;
     border: 5px solid #89F336;
-    margin-left: 1150px;
-    margin-top: 40px;
 }
-#FotoJS{
-    width: 100px;         /* Largura fixa */
-    height: 100px;
-    border-radius: 50%;
-    right: 20px;
-    margin-left: 1350px;
-    object-fit: cover;
-    object-fit: cover;
-    position: relative;
-    top: 0px;   /* negativo sobe; positivo desce */
-}
-#FotoPY{
-    width: 100px;         /* Largura fixa */
-    height: 100px;
-    border-radius: 50%;
-    margin-left: 1200px;
-    top: 0px;
-    object-fit: cover;
-    position: relative;
-    top: -102px;   /* negativo sobe; positivo desce */
-}
-#FotoAR{
-    width: 100px;         /* Largura fixa */
-    height: 100px;
-    border-radius: 50%;
-    margin-left: 1500px;
-    top: 0px;
-    object-fit: cover;
-    position: relative;
-    top: -205px;   /* negativo sobe; positivo desce */
-}
-#FotoHTML{
-    width: 100px;         /* Largura fixa */
-    height: 100px;
-    border-radius: 50%;
-    margin-left: 1500px;
-    top: 0px;
-    object-fit: cover;
-    position: relative;
-    top: -205px;
-}
-#FotoCSS{
-    width: 100px;         /* Largura fixa */
-    height: 100px;
-    border-radius: 50%;
-    margin-left: 1500px;
-    top: 0px;
-    object-fit: cover;
-    position: relative;
-    top: -205px;
-}
-p{
-    
-  max-width: 35ch;
-  font-size: clamp(1rem, 2vw, 1.5rem);
 
+.logos {
+    display: flex;
+    flex-wrap: wrap;          /* quebra de linha se faltar espaço */
+    justify-content: center;
+    gap: 10px;
 }
-.introducao1{
-    font-size: 2rem;
+
+.logos img {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+
+/* =========================================
+   RODAPÉ
+   ========================================= */
+
+.links-de-contato {
+    padding-block: 30px;
+}
+
+
+/* =========================================
+   CELULAR (telas de até 800px)
+   ========================================= */
+
+@media (max-width: 800px) {
+
+    .sobre {
+        grid-template-columns: 1fr;   /* uma coluna só */
+    }
+
+    .lateral {
+        order: -1;                    /* foto aparece antes do texto */
+    }
+
+    #MinhaFoto {
+        max-width: 300px;
+    }
 }
