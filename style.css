@@ -153,21 +153,70 @@ h1 {
 }
 
 
-/* =========================================
-   CELULAR (telas de até 800px)
-   ========================================= */
-
 @media (max-width: 800px) {
 
     .sobre {
-        grid-template-columns: 1fr;   /* uma coluna só */
+        grid-template-columns: 1fr;
     }
 
     .lateral {
-        order: -1;                    /* foto aparece antes do texto */
+        order: -1;
     }
 
     #MinhaFoto {
         max-width: 300px;
     }
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#Sacred-Dungeons {
+    width: 100%;
+    width: 300px;
+    height: auto;
+    aspect-ratio: 1;          
+    border-radius: 5%;       
+    object-fit: cover;
+    position: relative;
+    top: 1350px;
+    border: 2px solid #A1A1AA;
+}
+
+#SensiMap {
+    width: 100%;
+    width: 300px;
+    height: auto;
+    aspect-ratio: 1;          
+    border-radius: 5%;       
+    object-fit: cover;
+    position: relative;
+    top: -150px;
+    border: 2px solid #A1A1AA;
+}
+
+#SentinelaLog {
+    width: 100%;
+    width: 300px;
+    height: auto;
+    aspect-ratio: 1;          
+    border-radius: 5%;       
+    object-fit: cover;
+    position: relative;
+    top: 100px;
+    border: 2px solid #A1A1AA;
 }
