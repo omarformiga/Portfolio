@@ -1,9 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&display=swap');
 
-/* =========================================
-   BASE (vale para a página inteira)
-   ========================================= */
-
 * {
     box-sizing: border-box;   /* padding e borda contam dentro da largura */
 }
@@ -20,27 +16,25 @@ a {
     margin-left: 40px;
 }
 
-/* Caixa que limita a largura e centraliza (usada no header, main e footer) */
+
 .conteudo {
-    max-width: 1200px;        /* nunca passa disso */
-    margin-inline: auto;      /* centraliza quando a tela é maior */
+    max-width: 1200px;       
+    margin-inline: auto;      
     padding: 0 20px;
 }
 
 
-/* =========================================
-   CABEÇALHO
-   ========================================= */
+
 
 .topo {
-    position: sticky;         /* gruda no topo quando você rola */
+    position: sticky;         
     top: 0;
-    z-index: 10;              /* fica por cima do resto */
+    z-index: 10;              
     background-color: #0A0A0A;
     transition: opacity 0.4s ease, transform 0.4s ease;
 }
 
-/* Classe que o main.js adiciona para esconder o cabeçalho ao rolar */
+
 .topo.escondido {
     opacity: 0;
     transform: translateY(-20px);
@@ -49,9 +43,9 @@ a {
 
 .topo-interno {
     display: flex;
-    justify-content: space-between;   /* título na esquerda, menu na direita */
+    justify-content: space-between;  
     align-items: center;
-    flex-wrap: wrap;                  /* o menu desce se faltar espaço */
+    flex-wrap: wrap;  
     gap: 20px;
     padding-block: 20px;
 }
@@ -60,7 +54,7 @@ a {
     margin: 0;
     font-size: 1.6rem;
     font-weight: 700;
-    border-bottom: 10px solid #89F336;   /* a barra verde embaixo do título */
+    border-bottom: 10px solid #89F336;   
 }
 
 .menu {
@@ -83,13 +77,16 @@ a {
 }
 
 
-/* =========================================
-   CONTEÚDO: texto de um lado, foto do outro
-   ========================================= */
+
+.introducao-dentro-do-retangulo{
+    max-width: 45ch;
+    font-size: clamp(1rem, 2vw, 1.5rem);
+}
+
 
 .sobre {
     display: grid;
-    grid-template-columns: 1fr 400px;   /* texto flexível + coluna fixa da foto */
+    grid-template-columns: 1fr 400px;   
     gap: 40px;
     align-items: start;
     padding-block: 40px;
@@ -110,9 +107,7 @@ h1 {
 }
 
 
-/* =========================================
-   COLUNA LATERAL: foto e ícones
-   ========================================= */
+
 
 .lateral {
     display: flex;
@@ -121,17 +116,19 @@ h1 {
     gap: 20px;
 }
 
+
+
 #MinhaFoto {
     width: 100%;
-    aspect-ratio: 1;          /* altura igual à largura = quadrado */
-    border-radius: 50%;       /* quadrado vira círculo */
+    aspect-ratio: 1;          
+    border-radius: 50%;       
     object-fit: cover;
     border: 5px solid #89F336;
 }
 
 .logos {
     display: flex;
-    flex-wrap: wrap;          /* quebra de linha se faltar espaço */
+    flex-wrap: wrap;          
     justify-content: center;
     gap: 10px;
 }
@@ -143,63 +140,49 @@ h1 {
     object-fit: cover;
 }
 
+.certificados img {
+    object-fit: cover;
+    width: 100%;
+    width: 400px;
+    height: 300px;
+    aspect-ratio: 1;          
+    border-radius: 5%;       
+    object-fit: cover;
+    position: relative;
+    top: 250px;
+    border: 2px solid #A1A1AA;
+    margin-top: 135px;
+    right: 0px;
+}
 
-/* =========================================
-   RODAPÉ
-   ========================================= */
+.t-{
+    color: #89F336;
+}
+
 
 .links-de-contato {
     padding-block: 30px;
 }
 
 
-@media (max-width: 800px) {
-
-    .sobre {
-        grid-template-columns: 1fr;
-    }
-
-    .lateral {
-        order: -1;
-    }
-
-    #MinhaFoto {
-        max-width: 300px;
-    }
-}
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
 
 #Sacred-Dungeons {
     width: 100%;
-    width: 300px;
+    width: 350px;
     height: auto;
     aspect-ratio: 1;          
     border-radius: 5%;       
     object-fit: cover;
     position: relative;
-    top: 1350px;
+    top: 1300px;
     border: 2px solid #A1A1AA;
+    right: -20px;
 }
 
 #SensiMap {
     width: 100%;
-    width: 300px;
+    width: 350px;
     height: auto;
     aspect-ratio: 1;          
     border-radius: 5%;       
@@ -207,16 +190,19 @@ h1 {
     position: relative;
     top: -150px;
     border: 2px solid #A1A1AA;
+    right: -20px;
 }
 
 #SentinelaLog {
     width: 100%;
-    width: 300px;
+    width: 350px;
     height: auto;
     aspect-ratio: 1;          
     border-radius: 5%;       
     object-fit: cover;
     position: relative;
-    top: 100px;
+    top: 50px;
     border: 2px solid #A1A1AA;
+    right: -20px;
 }
+
