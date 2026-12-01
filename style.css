@@ -78,10 +78,6 @@ a {
 }
 
 
-.introducao-dentro-do-retangulo{
-    max-width: 45ch;
-    font-size: clamp(1rem, 2vw, 1.5rem);
-}
 
 
 .sobre {
@@ -201,3 +197,70 @@ h1 {
     right: -20px;
 }
 
+
+#JavaScript {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.2s ease;
+}
+
+#JavaScript:hover {
+  z-index: 50;
+  transform: scale(1.15);
+}
+
+#Fundamentos-De-Hardware {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.2s ease;
+}
+
+#Fundamentos-De-Hardware:hover {
+  z-index: 50;
+  transform: scale(1.15);
+}
+
+#Gestao-De-Agil {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.2s ease;
+}
+
+#Gestao-De-Agil:hover {
+  z-index: 50;
+  transform: scale(1.15);
+}
+
+#SentinelaLog {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.2s ease;
+}
+#SentinelaLog:hover {
+  z-index: 50;
+  transform: scale(1.15);
+}
+
+
+#SensiMap {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.2s ease;
+}
+
+#SensiMap:hover {
+  z-index: 50;
+  transform: scale(1.15);
+}
+
+
+#Sacred-Dungeons {
+  position: relative;
+  z-index: 1;
+  transition: transform 0.2s ease;
+}
+
+#Sacred-Dungeons:hover {
+  z-index: 50;
+  transform: scale(1.15);
+}
