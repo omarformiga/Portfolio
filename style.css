@@ -23,6 +23,9 @@ a {
     padding: 0 20px;
 }
 
+.detalhe-aleatorio{
+    font-size: 1.5rem;
+}
 
 .topo {
     position: sticky;         
@@ -167,7 +170,7 @@ h1 {
     border-radius: 5%;       
     object-fit: cover;
     position: relative;
-    top: 1300px;
+    top: 1500px;
     border: 2px solid #A1A1AA;
     right: -20px;
 }
@@ -180,7 +183,7 @@ h1 {
     border-radius: 5%;       
     object-fit: cover;
     position: relative;
-    top: -150px;
+    top: -120px;
     border: 2px solid #A1A1AA;
     right: -20px;
 }
@@ -193,7 +196,7 @@ h1 {
     border-radius: 5%;       
     object-fit: cover;
     position: relative;
-    top: 50px;
+    top: 120px;
     border: 2px solid #A1A1AA;
     right: -20px;
 }
