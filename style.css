@@ -1,7 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&display=swap');
 
 * {
-    box-sizing: border-box;   /* padding e borda contam dentro da largura */
+    box-sizing: border-box;
 }
 
 body {
@@ -22,8 +22,6 @@ a {
     margin-inline: auto;      
     padding: 0 20px;
 }
-
-
 
 
 .topo {
@@ -77,7 +75,6 @@ a {
 }
 
 
-
 .introducao-dentro-do-retangulo{
     max-width: 45ch;
     font-size: clamp(1rem, 2vw, 1.5rem);
@@ -105,8 +102,6 @@ h1 {
 .texto .introducao {
     font-size: 2rem;
 }
-
-
 
 
 .lateral {
@@ -163,9 +158,6 @@ h1 {
 .links-de-contato {
     padding-block: 30px;
 }
-
-
-
 
 #Sacred-Dungeons {
     width: 100%;
