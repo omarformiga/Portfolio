@@ -264,3 +264,34 @@ h1 {
   z-index: 50;
   transform: scale(1.15);
 }
+
+.contatologo {
+    display: flex;
+    flex-direction: column; /* Deixa um ícone debaixo do outro */
+    gap: 30px;
+    position: relative;
+    top: -148px;
+    right: -330px; /* Ajuste esse valor para não encostar no texto */
+}
+
+.contatologo img {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+#customizacaodaslogos{
+    display: flex;
+    gap: 30px;
+    position: relative;
+    top: 0px;
+    right: 20px; /* Ajuste esse valor para não encostar no texto */
+}
+
+#customizacaodaslogos img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
