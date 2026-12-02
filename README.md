@@ -8,7 +8,7 @@ O portfólio conta com navegação fixa e responsiva dividida em três páginas 
 
 - **Sobre Mim (`index.html`):** Apresentação pessoal, formação em Ciência da Computação na CESAR School, interesses em desenvolvimento back-end e projetos internacionais, principais linguagens e ferramentas além de meus links de contato.
 - **Projetos (`projetos.html`):** Detalhamento dos projetos desenvolvidos em equipe, tecnologias aplicadas e links para os respectivos repositórios e demonstrações.
-- **Certificados (`certificados.html`):** Formações complementares que consolidaram conhecimentos em programação, arquitetura de hardware e metodologias ágeis.
+- **Certificados (`certificados.html`):** Formações complementares que consolidaram conhecimentos em programação (especificamente JavaScript), arquitetura de hardware e metodologias ágeis.
 
 ## Projetos em Destaque
 
