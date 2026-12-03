@@ -153,9 +153,17 @@ h1 {
     color: #89F336;
 }
 
-
 .links-de-contato {
+    display: flex;
+    justify-content: flex-start;  
+    align-items: flex-start;              
+    flex-wrap: wrap;                  
+    gap: 20px;
     padding-block: 30px;
+}
+
+.links-de-contato p {
+    margin: 0;                      
 }
 
 #Sacred-Dungeons {
@@ -264,14 +272,11 @@ h1 {
   z-index: 50;
   transform: scale(1.15);
 }
+.contatologo a { margin-left: 0; }
 
 .contatologo {
     display: flex;
-    flex-direction: column; /* Deixa um ícone debaixo do outro */
     gap: 30px;
-    position: relative;
-    top: -148px;
-    right: -145px; /* Ajuste esse valor para não encostar no texto */
 }
 
 .contatologo img {
@@ -279,32 +284,34 @@ h1 {
     height: 30px;
     border-radius: 50%;
     object-fit: cover;
+    display: block;                  
+    transition: transform 0.2s ease;
 }
 
-#customizacaodaslogos{
+.customizacaodaslogos{
     display: flex;
     gap: 30px;
     position: relative;
     top: 0px;
-    right: 20px; /* Ajuste esse valor para não encostar no texto */
+    right: 20px; 
 }
 
-#customizacaodaslogos img {
+.customizacaodaslogos img {
     width: 50px;
     height: 50px;
     border-radius: 50%;
     object-fit: cover;
 }
 
-#customizacaodalogoquetavamedandotrabalhoextra{
+.customizacaodalogoquetavamedandotrabalhoextra{
     display: flex;
     gap: 30px;
     position: relative;
     top: -70px;
-    right: -60px; /* Ajuste esse valor para não encostar no texto */
+    right: -60px; 
 }
 
-#customizacaodalogoquetavamedandotrabalhoextra img{
+.customizacaodalogoquetavamedandotrabalhoextra img{
     width: 50px;
     height: 50px;
     border-radius: 50%;
