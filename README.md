@@ -1,7 +1,7 @@
 # Portfólio — Omar Formiga
 
 Portfólio pessoal desenvolvido para apresentar minha trajetória na área de tecnologia, projetos acadêmicos e colaborativos, habilidades técnicas e certificações.
-
+link: https://omarformiga.github.io/Portfolio/
 ## Visão Geral
 
 O portfólio conta com navegação fixa e responsiva dividida em três páginas principais:
