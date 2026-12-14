@@ -322,3 +322,74 @@ h1 {
 .cor-laranja{
     color: #FF6B00;
 }
+
+@media (max-width: 800px) {
+
+    main.conteudo {
+        padding-block: 20px;
+    }
+
+    /* Cabeçalho: título em cima, menu embaixo */
+    .topo-interno {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 12px;
+        padding-block: 12px;
+    }
+
+    .titulo-site {
+        font-size: 1.1rem;
+        border-bottom-width: 6px;
+    }
+
+    .menu {
+        gap: 20px;
+        font-size: 1.05rem;
+    }
+
+    /* Todas as colunas viram uma só */
+    .sobre,
+    .bloco,
+    .certificados {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    /* Foto de perfil aparece antes do texto */
+    .lateral {
+        order: -1;
+        margin-top: 0;
+    }
+
+    #MinhaFoto {
+        max-width: 280px;
+    }
+
+    /* O texto ocupa a largura toda da tela */
+    .texto p {
+        max-width: none;
+    }
+
+    .texto .introducao {
+        font-size: 1.5rem;
+    }
+
+    /* Imagens de projetos e certificados não ficam gigantes */
+    .bloco > img {
+        max-width: 420px;
+    }
+
+    .links-de-contato {
+        flex-direction: column;
+        gap: 12px;
+    }
+}
+
+
+/* No celular não existe "passar o mouse", então tira o aumento da imagem */
+@media (hover: none) {
+
+    .bloco > img:hover {
+        transform: none;
+    }
+}
